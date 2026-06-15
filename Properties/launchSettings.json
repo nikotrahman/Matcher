@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Matcher": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
